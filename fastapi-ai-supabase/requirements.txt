@@ -1,0 +1,99 @@
+# FastAPI and ASGI
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+gunicorn==21.2.0
+
+# Database and ORM
+sqlalchemy[asyncio]==2.0.23
+asyncpg==0.29.0
+alembic==1.12.1
+psycopg2-binary==2.9.9
+
+# Supabase
+supabase==2.0.2
+postgrest==0.13.0
+
+# Vector Database and AI
+pgvector==0.2.4
+qdrant-client==1.6.9
+chromadb==0.4.18
+
+# AI and ML Libraries
+openai==1.3.7
+anthropic==0.7.8
+transformers==4.36.2
+sentence-transformers==2.2.2
+torch==2.1.1
+torchvision==0.16.1
+numpy==1.24.4
+scikit-learn==1.3.2
+pandas==2.1.4
+
+# Image Processing
+Pillow==10.1.0
+opencv-python==4.8.1.78
+pytesseract==0.3.10
+
+# Text Processing
+spacy==3.7.2
+nltk==3.8.1
+textblob==0.17.1
+langchain==0.0.350
+langchain-openai==0.0.2
+
+# Authentication and Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+cryptography==41.0.7
+
+# Caching and Storage
+redis[hiredis]==5.0.1
+aioredis==2.0.1
+
+# HTTP Client
+httpx==0.25.2
+aiohttp==3.9.1
+
+# Data Validation
+pydantic[email]==2.5.0
+pydantic-settings==2.0.3
+
+# Background Tasks
+celery[redis]==5.3.4
+dramatiq[redis]==1.14.2
+
+# Monitoring and Logging
+loguru==0.7.2
+prometheus-client==0.19.0
+opentelemetry-api==1.21.0
+opentelemetry-sdk==1.21.0
+opentelemetry-instrumentation-fastapi==0.42b0
+
+# File Processing
+python-docx==1.1.0
+PyPDF2==3.0.1
+python-pptx==0.6.23
+openpyxl==3.1.2
+
+# Web Scraping (for content ingestion)
+beautifulsoup4==4.12.2
+scrapy==2.11.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-mock==3.12.0
+factory-boy==3.3.0
+
+# Development
+black==23.11.0
+isort==5.12.0
+flake8==6.1.0
+mypy==1.7.1
+
+# Utilities
+python-dotenv==1.0.0
+typer==0.9.0
+rich==13.7.0
+jinja2==3.1.2
